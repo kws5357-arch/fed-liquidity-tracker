@@ -45,7 +45,7 @@ def main():
     for key, sid in SERIES.items():
         result["series"][key] = fetch_series(sid)
 
-    with open("data/liquidity.json", "w", encoding="utf-8") as f:
+    with open("data/dashboard.json", "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False)
 
 
