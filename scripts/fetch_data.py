@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 
 API_KEY = os.environ["FRED_API_KEY"]
 
-# 나중에 단기국채 지표를 추가할 때는 이 딕셔너리에 항목만 한 줄 추가하면 됩니다.
 SERIES = {
     "walcl": "WALCL",          # 연준 총자산 (주간)
     "wtregen": "WTREGEN",      # 재무부 일반계정 TGA (주간)
